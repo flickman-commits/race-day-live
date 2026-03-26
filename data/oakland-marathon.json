@@ -1,0 +1,183 @@
+{
+  "raceName": "Oakland Marathon",
+  "slug": "oakland-marathon",
+  "raceDate": "March 22, 2026",
+  "startTime": "7:00 AM",
+  "courseDistance": "26.2",
+  "hasHalfMarathon": true,
+  "timeLimitHours": 7,
+
+  "weather": {
+    "icon": "partly-cloudy",
+    "temp": 58,
+    "high": 63,
+    "low": 52,
+    "wind": "8 mph NW",
+    "rainPct": 5,
+    "whatToWear": "Layers you can peel off. Start with a light jacket for the early morning chill — by mid-morning you'll want just a tee. Sunglasses recommended. Comfortable shoes for standing and walking between spots."
+  },
+
+  "watchSpots": [
+    {
+      "mile": 2,
+      "name": "Snow Park",
+      "address": "Lakeside Dr & 19th St, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=Snow+Park+Oakland",
+      "description": "Great early energy. Catch them while they're fresh and the crowd is thick. Close to BART if you're coming from SF. Grab coffee at Blue Bottle on the way.",
+      "arriveBufferMinutes": 20
+    },
+    {
+      "mile": 6,
+      "name": "Lake Merritt",
+      "address": "Lakeshore Ave & El Embarcadero, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=Lakeshore+Ave+El+Embarcadero+Oakland",
+      "description": "The most scenic spot on the course. Runners loop the lake here — if you position yourself right, you can see them twice. Plenty of food trucks nearby.",
+      "arriveBufferMinutes": 25
+    },
+    {
+      "mile": 13,
+      "name": "Rockridge District",
+      "address": "College Ave & Manila Ave, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=College+Ave+Manila+Ave+Oakland",
+      "description": "Halfway point energy. This is where the half marathoners finish and full marathoners need the most encouragement. Great brunch spots on College Ave while you wait.",
+      "arriveBufferMinutes": 20
+    },
+    {
+      "mile": 18,
+      "name": "Montclair Village",
+      "address": "Mountain Blvd & Moraga Ave, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=Mountain+Blvd+Moraga+Ave+Oakland",
+      "description": "The wall. Miles 18-20 are where marathoners dig deep. Your cheering matters most here. Bring the loud signs. There's a great bakery at the corner.",
+      "arriveBufferMinutes": 25
+    },
+    {
+      "mile": 24,
+      "name": "Jack London Square",
+      "address": "Broadway & Embarcadero W, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=Jack+London+Square+Oakland",
+      "description": "Almost there. Runners can smell the finish line. The energy picks back up here and the crowd is massive. Easy to get to from the finish area.",
+      "arriveBufferMinutes": 15
+    },
+    {
+      "mile": 26,
+      "name": "Finish Line — Frank Ogawa Plaza",
+      "address": "14th St & Broadway, Oakland",
+      "googleMapsLink": "https://maps.google.com/?q=Frank+Ogawa+Plaza+Oakland",
+      "description": "The moment. Position yourself near the finish chute for the best view. Family meetup area is behind the main stage, organized A-Z by last name.",
+      "arriveBufferMinutes": 30
+    }
+  ],
+
+  "streetClosures": {
+    "full": [
+      { "street": "Broadway (Grand Ave to 11th St)", "time": "5:00 AM – 2:00 PM" },
+      { "street": "Lakeside Dr (entire)", "time": "5:30 AM – 12:00 PM" },
+      { "street": "Grand Ave (Broadway to Lake Park Ave)", "time": "5:30 AM – 1:00 PM" },
+      { "street": "14th St (Broadway to Clay St)", "time": "5:00 AM – 3:00 PM" }
+    ],
+    "rolling": [
+      { "street": "MacArthur Blvd", "time": "Reopens ~10:30 AM" },
+      { "street": "Hegenberger Rd", "time": "Reopens ~11:00 AM" },
+      { "street": "College Ave (Rockridge)", "time": "Reopens ~12:00 PM" },
+      { "street": "Mountain Blvd", "time": "Reopens ~1:00 PM" }
+    ],
+    "closureStart": "5:00 AM",
+    "closureEnd": "~3:00 PM",
+    "mapPdfLink": "https://oaklandmarathon.com/road-closures",
+    "googleMapsRouteLink": "https://maps.google.com/?q=Oakland+Marathon+Route"
+  },
+
+  "trackingAppName": "Oakland Marathon App",
+  "trackingAppLink": "https://oaklandmarathon.com/app",
+
+  "videoFAQ": [
+    { "question": "Where should I stand to see my runner twice?", "duration": "1:24" },
+    { "question": "How do I track my runner on race day?", "duration": "1:08" },
+    { "question": "What should I write on my sign?", "duration": "1:45" },
+    { "question": "What time should I arrive?", "duration": "0:52" },
+    { "question": "Where do I meet them after they finish?", "duration": "1:12" },
+    { "question": "What do I do while I wait?", "duration": "1:30" }
+  ],
+
+  "funFacts": [
+    {
+      "title": "Founded in 2010",
+      "description": "The Oakland Marathon started as a grassroots effort to celebrate Oakland's diverse neighborhoods. The first race had just 2,500 runners."
+    },
+    {
+      "title": "The course",
+      "description": "Runners pass through 15 distinct Oakland neighborhoods — from the shores of Lake Merritt to the hills of Montclair and back down to Jack London Square."
+    },
+    {
+      "title": "Course record",
+      "description": "Men's: 2:19:34 (2019). Women's: 2:42:01 (2018). The hilly course makes these times especially impressive."
+    },
+    {
+      "title": "Conversation starter",
+      "description": "Oakland's course has more elevation gain than NYC, Chicago, or Berlin. When your runner tells you how hard it was — believe them."
+    }
+  ],
+
+  "notableRunners": [
+    {
+      "name": "Marcus Thompson",
+      "context": "Local sports reporter, running his first marathon after covering them for 10 years",
+      "bib": "142"
+    },
+    {
+      "name": "Sarah Chen",
+      "context": "Running for Oakland Children's Hospital, attempting a sub-3:30",
+      "bib": "1087"
+    },
+    {
+      "name": "Coach Ray Wallace",
+      "context": "East Oakland running club founder, his 20th consecutive Oakland Marathon",
+      "bib": "26"
+    }
+  ],
+
+  "afterSpots": [
+    {
+      "name": "Finisher Village",
+      "description": "Food trucks, beer garden, live music, and the family meetup area (A-Z by last name behind the main stage). Medal engraving station near the east entrance.",
+      "detail": "Opens 9:00 AM · Closes 3:00 PM"
+    },
+    {
+      "name": "Lake Chalet",
+      "description": "Waterfront restaurant right on the lake. Great for a celebratory brunch — the huevos rancheros are legendary. Reservations recommended.",
+      "detail": "0.4 miles from finish · $$"
+    },
+    {
+      "name": "Drake's Dealership",
+      "description": "Massive outdoor beer garden in Uptown. Perfect for large groups. No reservations needed — just show up and grab a table in the courtyard.",
+      "detail": "0.6 miles from finish · $$"
+    },
+    {
+      "name": "Homeroom",
+      "description": "Oakland's famous mac and cheese spot. Exactly the comfort food a marathoner needs. Small spot, so expect a wait after noon.",
+      "detail": "1.2 miles from finish · $"
+    }
+  ],
+
+  "products": [
+    {
+      "name": "Oakland Marathon Finisher Print",
+      "description": "Personalized with their finish time, pace, bib number, and race-day weather. Archival matte fine art paper in a pro-grade frame.",
+      "price": "From $85",
+      "badge": "Most popular gift",
+      "url": "https://trackstar.art/products/oakland-marathon?utm_source=raceday&utm_medium=web&utm_campaign=oakland-marathon&utm_content=shop-section"
+    },
+    {
+      "name": "Race Day Spectator Sign",
+      "description": "Custom-printed corrugated sign with your runner's name. Waterproof, lightweight, and impossible to miss in a crowd.",
+      "price": "$25",
+      "badge": "New",
+      "url": "https://trackstar.art/products/spectator-sign?utm_source=raceday&utm_medium=web&utm_campaign=oakland-marathon&utm_content=shop-section"
+    }
+  ],
+
+  "partners": [
+    { "name": "Run With Rally", "role": "Voice notes at every mile" },
+    { "name": "GU Energy", "role": "Official nutrition partner" }
+  ]
+}

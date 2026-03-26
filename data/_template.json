@@ -1,0 +1,91 @@
+{
+  "raceName": "",
+  "slug": "",
+  "raceDate": "",
+  "startTime": "",
+  "courseDistance": "26.2",
+  "hasHalfMarathon": true,
+  "timeLimitHours": 7,
+
+  "weather": {
+    "icon": "partly-cloudy",
+    "temp": 0,
+    "high": 0,
+    "low": 0,
+    "wind": "",
+    "rainPct": 0,
+    "whatToWear": ""
+  },
+
+  "watchSpots": [
+    {
+      "mile": 0,
+      "name": "",
+      "address": "",
+      "googleMapsLink": "",
+      "description": "",
+      "arriveBufferMinutes": 20
+    }
+  ],
+
+  "streetClosures": {
+    "full": [
+      { "street": "", "time": "" }
+    ],
+    "rolling": [
+      { "street": "", "time": "" }
+    ],
+    "closureStart": "",
+    "closureEnd": "",
+    "mapPdfLink": "",
+    "googleMapsRouteLink": ""
+  },
+
+  "trackingAppName": "",
+  "trackingAppLink": "",
+
+  "videoFAQ": [
+    { "question": "Where should I stand to see my runner twice?", "duration": "1:24" },
+    { "question": "How do I track my runner on race day?", "duration": "1:08" },
+    { "question": "What should I write on my sign?", "duration": "1:45" },
+    { "question": "What time should I arrive?", "duration": "0:52" },
+    { "question": "Where do I meet them after they finish?", "duration": "1:12" },
+    { "question": "What do I do while I wait?", "duration": "1:30" }
+  ],
+
+  "funFacts": [
+    { "title": "", "description": "" },
+    { "title": "", "description": "" },
+    { "title": "", "description": "" },
+    { "title": "", "description": "" }
+  ],
+
+  "notableRunners": [
+    { "name": "", "context": "", "bib": "" }
+  ],
+
+  "afterSpots": [
+    { "name": "", "description": "", "detail": "" }
+  ],
+
+  "products": [
+    {
+      "name": "Personalized Finisher Print",
+      "description": "Personalized with their finish time, pace, bib number, and race-day weather. Archival matte fine art paper in a pro-grade frame.",
+      "price": "From $85",
+      "badge": "Most popular gift",
+      "url": ""
+    },
+    {
+      "name": "Race Day Spectator Sign",
+      "description": "Custom-printed corrugated sign with your runner's name. Waterproof, lightweight, and impossible to miss in a crowd.",
+      "price": "$25",
+      "badge": "New",
+      "url": ""
+    }
+  ],
+
+  "partners": [
+    { "name": "", "role": "" }
+  ]
+}
